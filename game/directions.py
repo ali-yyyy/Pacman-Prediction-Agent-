@@ -1,0 +1,8 @@
+UP = (-1, 0)
+DOWN = (1, 0)
+LEFT = (0, -1)
+RIGHT = (0, 1)
+STOP = (0, 0)
+
+
+ALL_DIRECTIONS = [UP, DOWN, LEFT, RIGHT]
